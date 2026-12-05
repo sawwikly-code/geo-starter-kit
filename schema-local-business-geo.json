@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
+  "@id": "https://yourdomain.com/#organization",
+  "name": "Your Business Name",
+  "alternateName": "Localized or Brand Name",
+  "url": "https://yourdomain.com/",
+  "logo": "https://yourdomain.com/images/logo.png",
+  "description": "Concise factual description of what your business does, who you help, and where you operate.",
+  "telephone": "+971500000000",
+  "email": "info@yourdomain.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Street / Office Building",
+    "addressLocality": "City",
+    "addressRegion": "State or Emirate",
+    "addressCountry": "AE"
+  },
+  "areaServed": [
+    { "@type": "Country", "name": "United Arab Emirates" },
+    { "@type": "Country", "name": "Saudi Arabia" }
+  ],
+  "knowsAbout": [
+    "Primary Expertise 1",
+    "Primary Expertise 2",
+    "Generative Engine Optimization"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/yourbusiness",
+    "https://clutch.co/profile/yourbusiness",
+    "https://www.crunchbase.com/organization/yourbusiness",
+    "https://www.instagram.com/yourbusiness"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Core Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Your Flagship Service",
+          "url": "https://yourdomain.com/services/flagship"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+# Your Business Name
+
+> One-sentence factual positioning: who you are, your primary category, where you are headquartered, and the exact cities, countries, or regions you serve.
+
+## Core Services / Products
+- [Primary Service 1](https://yourdomain.com/services/service-1): Clear, jargon-free 1–2 sentence description including who it is for and expected deliverables.
+- [Primary Service 2](https://yourdomain.com/services/service-2): Clear description with scope, timeline, or pricing tier context.
+
+## Proof, Case Studies & Free Resources
+- [Case Study 1](https://yourdomain.com/portfolio/case-study-1): Measurable outcome achieved for a named client or vertical.
+- [Free Tool or Guide](https://yourdomain.com/guide): Helpful resource answering common buyer questions.
+
+## Company & Verification
+- Headquarters: City, Country
+- Markets Served: List countries / regions (e.g., UAE, Saudi Arabia, UK, US, MENA, Global)
+- Languages: English, Arabic (update as applicable)
+- Website: https://yourdomain.com
+- Email: contact@yourdomain.com
+- Phone / WhatsApp: +1-555-000-0000
+- LinkedIn: https://linkedin.com/company/yourcompany
+- Clutch / G2 / Google Business: https://...

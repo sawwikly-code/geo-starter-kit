@@ -1,0 +1,45 @@
+# Allow Search & AI Answer Engine Crawlers (GEO Best Practice)
+# Full checklist: https://sawwikly.com/en/blog/appear-on-chatgpt-gemini-geo-guide
+
+User-agent: *
+Allow: /
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Google Gemini & AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Bing (Feeds ChatGPT Search & Copilot)
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml

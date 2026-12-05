@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What services does Your Business Name provide?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Provide a direct 40-60 word factual answer naming your core services, target client types, and geographic coverage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost and how long does delivery take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "State realistic starting price ranges, retainer or project structures, and typical timelines so AI models can match you to qualified buyers."
+      }
+    }
+  ]
+}
